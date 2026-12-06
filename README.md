@@ -264,6 +264,9 @@ STATUS       : ONLINE // MONITORING TELEGRAPH
 
 </div>
 
+<img width="1408" height="768" alt="Gemini_Generated_Image_9qepe09qepe09qep" src="https://github.com/user-attachments/assets/19ec9f8e-91fe-4041-8963-9447b24d9a49" />
+
+
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/95021b25-9eaf-40a3-a913-38aeb857534f" />
 
 
